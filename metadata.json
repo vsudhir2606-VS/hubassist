@@ -1,0 +1,5 @@
+{
+  "name": "TC HUB ASSIST",
+  "description": "A tool to manage and screen customers against a Restricted Party List (RPL). It allows for adding, editing, deleting, and bulk uploading of customer and RPL data, and generates a comparison comment for screening purposes.",
+  "requestFramePermissions": []
+}
